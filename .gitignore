@@ -1,0 +1,69 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+pubspec.lock
+
+# Build outputs
+build/
+**/build/
+*.apk
+*.ap_
+*.aab
+*.ipa
+*.dSYM/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Android/Gradle
+android/.gradle/
+android/local.properties
+**/gradle-wrapper.jar
+**/gradle-wrapper.properties.bak
+
+# iOS/Xcode
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/App.framework
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/
+ios/Runner.xcodeproj/project.xcworkspace/
+*.xcuserstate
+*.xcuserdata/
+
+# macOS
+macos/Pods/
+macos/Flutter/ephemeral/
+macos/Runner/GeneratedPluginRegistrant.*
+
+# Windows
+windows/flutter/ephemeral/
+
+# Linux
+linux/flutter/ephemeral/
+
+# Web
+.firebase/
+.firebaserc
+.flutter_build/
+
+# Misc
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep Firebase config committed
+!android/app/google-services.json
